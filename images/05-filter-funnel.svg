@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How one sweep filters jobs</title>
+  <desc id="d">A funnel with 10 steps, each box narrower than the one above: 1, check every watched careers page on Greenhouse, Ashby and Lever, 8 at a time, for free; 2, skip jobs already seen; 3, drop titles with the wrong level, for example senior, lead or manager; 4, keep titles with your role words; 5, keep your places; 6, optional, skip jobs posted before your start date; 7, drop jobs asking for more years than your limit; 8, optional, run the US rules; 9, optional, skip jobs you already applied to; 10, score the fit, save and alert. Optional steps have dashed borders. A note at the bottom says jobs dropped at any step are remembered, so they are not checked again.</desc>
+  <rect x="0" y="0" width="1000" height="680" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">How one sweep filters jobs</text>
+  <text x="500" y="68" text-anchor="middle" font-size="15" fill="#475569">Each step removes jobs that do not fit. What is left becomes your alert. Dashed steps are optional.</text>
+
+  <rect x="40" y="90" width="920" height="44" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="500" y="118" text-anchor="middle" font-size="16" fill="#0F172A">1. Check every watched careers page, 8 at a time (Greenhouse, Ashby, Lever: free)</text>
+
+  <rect x="65" y="144" width="870" height="44" rx="10" fill="#E0E7FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="500" y="172" text-anchor="middle" font-size="16" fill="#0F172A">2. Skip jobs already seen in an earlier sweep</text>
+
+  <rect x="90" y="198" width="820" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="500" y="226" text-anchor="middle" font-size="16" fill="#0F172A">3. Drop titles with the wrong level (example: senior, lead, manager)</text>
+
+  <rect x="115" y="252" width="770" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="500" y="280" text-anchor="middle" font-size="16" fill="#0F172A">4. Keep titles with your role words</text>
+
+  <rect x="140" y="306" width="720" height="44" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+  <text x="500" y="334" text-anchor="middle" font-size="16" fill="#0F172A">5. Keep your places</text>
+
+  <rect x="165" y="360" width="670" height="44" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="500" y="388" text-anchor="middle" font-size="16" fill="#0F172A">6. Optional: skip jobs posted before your start date</text>
+
+  <rect x="190" y="414" width="620" height="44" rx="10" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="500" y="442" text-anchor="middle" font-size="16" fill="#0F172A">7. Drop jobs asking for more years than your limit</text>
+
+  <rect x="215" y="468" width="570" height="44" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="500" y="496" text-anchor="middle" font-size="16" fill="#0F172A">8. Optional: run the US rules</text>
+
+  <rect x="240" y="522" width="520" height="44" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="500" y="550" text-anchor="middle" font-size="16" fill="#0F172A">9. Optional: skip jobs you already applied to</text>
+
+  <rect x="265" y="576" width="470" height="44" rx="10" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="500" y="604" text-anchor="middle" font-size="16" font-weight="700" fill="#14532D">10. Score the fit, save and alert</text>
+
+  <text x="500" y="656" text-anchor="middle" font-size="14" fill="#475569">Jobs dropped at any step are remembered, so they are not checked again.</text>
+</svg>

@@ -1,0 +1,17 @@
+# Personal files: never commit these
+preferences.json
+companies.txt
+digest.md
+jobs.csv
+state/
+logs/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.plist
+!template/*.example
+# System and Python junk
+.DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Why careers pages are faster</title>
+  <desc id="d">Top: one job's journey. On day 1 the company posts the job on its own careers page, and the script tells you at its next check. Later, sometimes days later and sometimes never, a copy shows up on big job websites. Later still, many people have applied. Bottom: how the script does it. 1, you pick companies in preferences.json, in companies.txt and, if you want, from your job applications spreadsheet. 2, the script finds each careers page on Greenhouse, Ashby or Lever, and tries again in 30 days if it is not found. 3, on the first check, jobs that were already open are recorded but not sent. 4, after that, every new job goes through your filters and the good ones reach your phone. Footer: companies on Workday or their own custom website cannot be watched by the script; check those pages by hand, as explained in What it cannot see.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="570" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="38" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">Why careers pages are faster</text>
+
+  <!-- Timeline of one job -->
+  <text x="40" y="84" font-size="16" font-weight="700" fill="#334155">One job's journey</text>
+  <line x1="60" y1="130" x2="940" y2="130" stroke="#94A3B8" stroke-width="4"/>
+  <circle cx="180" cy="130" r="14" fill="#15803D"/>
+  <circle cx="500" cy="130" r="14" fill="#B45309"/>
+  <circle cx="820" cy="130" r="14" fill="#64748B"/>
+  <text x="180" y="172" text-anchor="middle" font-size="16" font-weight="700" fill="#15803D">Day 1</text>
+  <text x="180" y="194" text-anchor="middle" font-size="15" fill="#0F172A">Company posts it on</text>
+  <text x="180" y="214" text-anchor="middle" font-size="15" fill="#0F172A">its own careers page</text>
+  <text x="500" y="172" text-anchor="middle" font-size="16" font-weight="700" fill="#B45309">Later (sometimes never)</text>
+  <text x="500" y="194" text-anchor="middle" font-size="15" fill="#0F172A">Days later, a copy may</text>
+  <text x="500" y="214" text-anchor="middle" font-size="15" fill="#0F172A">show up on big job websites</text>
+  <text x="820" y="172" text-anchor="middle" font-size="16" font-weight="700" fill="#475569">Later still</text>
+  <text x="820" y="194" text-anchor="middle" font-size="15" fill="#0F172A">Many people</text>
+  <text x="820" y="214" text-anchor="middle" font-size="15" fill="#0F172A">have applied</text>
+  <rect x="25" y="230" width="310" height="34" rx="8" fill="#DCFCE7" stroke="#15803D"/>
+  <text x="180" y="253" text-anchor="middle" font-size="15" font-weight="700" fill="#14532D">Script tells you at its next check</text>
+
+  <!-- How it works -->
+  <text x="40" y="306" font-size="16" font-weight="700" fill="#334155">How the script does it</text>
+
+  <rect x="24" y="320" width="212" height="138" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="130" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">1. Pick companies</text>
+  <text x="130" y="374" text-anchor="middle" font-size="15" fill="#0F172A">preferences.json,</text>
+  <text x="130" y="396" text-anchor="middle" font-size="15" fill="#0F172A">companies.txt and</text>
+  <text x="130" y="418" text-anchor="middle" font-size="15" fill="#0F172A">your applications</text>
+  <text x="130" y="440" text-anchor="middle" font-size="15" fill="#0F172A">spreadsheet (optional)</text>
+
+  <rect x="264" y="320" width="212" height="138" rx="12" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="370" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#1E3A8A">2. Find the page</text>
+  <text x="370" y="374" text-anchor="middle" font-size="15" fill="#0F172A">Looks on Greenhouse,</text>
+  <text x="370" y="396" text-anchor="middle" font-size="15" fill="#0F172A">Ashby or Lever.</text>
+  <text x="370" y="418" text-anchor="middle" font-size="15" fill="#0F172A">Not found? Tries</text>
+  <text x="370" y="440" text-anchor="middle" font-size="15" fill="#0F172A">again in 30 days</text>
+
+  <rect x="504" y="320" width="212" height="138" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="610" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">3. First check</text>
+  <text x="610" y="374" text-anchor="middle" font-size="15" fill="#0F172A">Jobs already open</text>
+  <text x="610" y="396" text-anchor="middle" font-size="15" fill="#0F172A">are recorded,</text>
+  <text x="610" y="418" text-anchor="middle" font-size="15" fill="#0F172A">but not sent</text>
+
+  <rect x="744" y="320" width="212" height="138" rx="12" fill="#F0FDF4" stroke="#15803D" stroke-width="2"/>
+  <text x="850" y="348" text-anchor="middle" font-size="16" font-weight="700" fill="#14532D">4. After that</text>
+  <text x="850" y="374" text-anchor="middle" font-size="15" fill="#0F172A">Every new job goes</text>
+  <text x="850" y="396" text-anchor="middle" font-size="15" fill="#0F172A">through your filters.</text>
+  <text x="850" y="418" text-anchor="middle" font-size="15" fill="#0F172A">The good ones reach</text>
+  <text x="850" y="440" text-anchor="middle" font-size="15" fill="#0F172A">your phone</text>
+
+  <line x1="238" y1="389" x2="260" y2="389" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="478" y1="389" x2="500" y2="389" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="718" y1="389" x2="740" y2="389" stroke="#334155" stroke-width="3" marker-end="url(#arrow)"/>
+
+  <rect x="24" y="482" width="932" height="64" rx="12" fill="#F1F5F9" stroke="#64748B" stroke-width="2"/>
+  <text x="500" y="508" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Company uses Workday or its own custom website?</text>
+  <text x="500" y="531" text-anchor="middle" font-size="15" fill="#0F172A">The script cannot watch it. Check those careers pages by hand (see "What it cannot see").</text>
+</svg>

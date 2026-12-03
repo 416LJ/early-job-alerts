@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="900" viewBox="0 0 1000 900" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Optional: extra rules for US jobs</title>
+  <desc id="d">An advanced, optional flow chart. Most readers can skip it. It runs only on US jobs, and only for the blocks you turn on in preferences.json. Both blocks are off in the template. First, if the restricted_work rules match, for example a security clearance, ITAR, EAR or U.S. person wording, the job is dropped. Second, if the visa rules in tn_screening find a drop pattern, for example US citizens only or green card holders only, the job is dropped. Third, if the job welcomes visa holders, for example it mentions sponsorship or relocation help, it is kept and tagged TN-friendly. Fourth, if it only says no visa sponsorship or must be authorized to work in the US, it is kept and tagged check sponsorship. Otherwise it is kept with no blockers. Notes explain how to turn the rules on, the Developer title note, the defence note and the no-description note. The tags use the letters TN because they are built into the script; read them as visa-friendly and check the visa wording. This is not legal advice.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="900" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="40" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">Optional: extra rules for US jobs</text>
+  <text x="500" y="66" text-anchor="middle" font-size="15" fill="#475569">Advanced: most readers can skip this. Runs only on US jobs. Both rules are off in the template.</text>
+
+  <rect x="200" y="88" width="400" height="50" rx="25" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="400" y="119" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">A new US job</text>
+  <line x1="400" y1="138" x2="400" y2="166" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Q1: restricted_work -->
+  <rect x="150" y="170" width="500" height="72" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="400" y="200" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">restricted_work: does a "drop" pattern match?</text>
+  <text x="400" y="224" text-anchor="middle" font-size="15" fill="#0F172A">Example: security clearance, ITAR, EAR, "U.S. person"</text>
+  <line x1="650" y1="206" x2="721" y2="206" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="686" y="196" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Yes</text>
+  <rect x="725" y="170" width="250" height="72" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="850" y="200" text-anchor="middle" font-size="16" font-weight="700" fill="#991B1B">Dropped</text>
+  <text x="850" y="224" text-anchor="middle" font-size="14" fill="#1E293B">Restricted work</text>
+  <line x1="400" y1="242" x2="400" y2="276" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="412" y="265" font-size="15" font-weight="700" fill="#334155">No</text>
+
+  <!-- Q2: tn_screening exclude -->
+  <rect x="150" y="280" width="500" height="72" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="400" y="310" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">tn_screening: does a visa "drop" pattern match?</text>
+  <text x="400" y="334" text-anchor="middle" font-size="15" fill="#0F172A">Example: "US citizens only", "green card holders only"</text>
+  <line x1="650" y1="316" x2="721" y2="316" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="686" y="306" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Yes</text>
+  <rect x="725" y="280" width="250" height="72" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="850" y="310" text-anchor="middle" font-size="16" font-weight="700" fill="#991B1B">Dropped</text>
+  <text x="850" y="334" text-anchor="middle" font-size="14" fill="#1E293B">Your visa would not fit</text>
+  <line x1="400" y1="352" x2="400" y2="386" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="412" y="375" font-size="15" font-weight="700" fill="#334155">No</text>
+
+  <!-- Q3: green -->
+  <rect x="150" y="390" width="500" height="72" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="400" y="420" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Does it welcome visa holders?</text>
+  <text x="400" y="444" text-anchor="middle" font-size="15" fill="#0F172A">Example: mentions sponsorship or relocation help</text>
+  <line x1="650" y1="426" x2="721" y2="426" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="686" y="415" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Yes</text>
+  <rect x="725" y="390" width="250" height="72" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="850" y="420" text-anchor="middle" font-size="16" font-weight="700" fill="#14532D">Kept</text>
+  <text x="850" y="444" text-anchor="middle" font-size="14" fill="#1E293B">Tagged [TN-friendly]</text>
+  <line x1="400" y1="462" x2="400" y2="496" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="412" y="485" font-size="15" font-weight="700" fill="#334155">No</text>
+
+  <!-- Q4: caution -->
+  <rect x="150" y="500" width="500" height="72" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="400" y="530" text-anchor="middle" font-size="15" fill="#0F172A">Does it only say "no visa sponsorship" or</text>
+  <text x="400" y="554" text-anchor="middle" font-size="15" fill="#0F172A">"must be authorized to work in the US"?</text>
+  <line x1="650" y1="536" x2="721" y2="536" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="686" y="526" text-anchor="middle" font-size="15" font-weight="700" fill="#334155">Yes</text>
+  <rect x="725" y="500" width="250" height="72" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="850" y="530" text-anchor="middle" font-size="16" font-weight="700" fill="#78350F">Kept</text>
+  <text x="850" y="554" text-anchor="middle" font-size="14" fill="#1E293B">Tagged [TN: check sponsorship]</text>
+  <line x1="400" y1="572" x2="400" y2="606" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="412" y="595" font-size="15" font-weight="700" fill="#334155">No</text>
+
+  <rect x="200" y="610" width="400" height="52" rx="12" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="400" y="642" text-anchor="middle" font-size="16" font-weight="700" fill="#14532D">Kept: no blockers found</text>
+
+  <!-- Notes -->
+  <rect x="30" y="688" width="940" height="192" rx="12" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="50" y="716" font-size="15" font-weight="700" fill="#0F172A">Notes</text>
+  <text x="50" y="742" font-size="15" fill="#334155">Turn a rule on: remove OFF_ from its name (OFF_restricted_work, OFF_tn_screening).</text>
+  <text x="50" y="766" font-size="15" fill="#334155">Title says Developer, Programmer, Web or Front-end, but not Engineer? Kept, with a note.</text>
+  <text x="50" y="790" font-size="15" fill="#334155">Mentions defence work or controlled information? Kept, with a note to read it closely.</text>
+  <text x="50" y="814" font-size="15" fill="#334155">No description to read? Kept, with a note to check it yourself (even with both rules off).</text>
+  <text x="50" y="842" font-size="14" fill="#475569">The tags use the letters TN because they are built into the script. Read them as visa-friendly / check visa.</text>
+  <text x="50" y="864" font-size="14" fill="#475569">ITAR and EAR: US export laws. This is a helper, not legal advice.</text>
+</svg>

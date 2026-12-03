@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  EXAMPLE schedule file for the job alert script.
+
+  This file tells macOS (through a built-in service called launchd) to run
+  the script at set times every day, even when no Terminal is open.
+
+  Further down, it has three placeholder words written in capital letters.
+  The guide (Part 6) replaces them for you with:
+
+    1. the name you picked for this schedule (only letters, numbers,
+       dots and dashes),
+    2. the full path to Python 3 on your Mac (type "which python3" in
+       Terminal to see it; it starts with a / sign),
+    3. the full path to your alerts folder (the folder where you put
+       jobalert.py; it starts with a / sign).
+
+  The finished file goes in the LaunchAgents folder inside your home folder,
+  named after your schedule name, with .plist at the end. LaunchAgents is the
+  standard place where every Mac looks for your own timer files.
+
+  Lines between the comment markers, like this block, are notes for you.
+  macOS ignores them.
+-->
+<plist version="1.0">
+<dict>
+
+  <!-- The name of this schedule. It must match the file name (without .plist). -->
+  <key>Label</key><string>SCHEDULE_NAME</string>
+
+  <!--
+    The command to run: Python, then the -I safety option (Python ignores
+    stray code in the current folder), then the script itself.
+    Spaces in the path are fine here.
+  -->
+  <key>ProgramArguments</key>
+  <array>
+    <string>PYTHON_PATH</string>
+    <string>-I</string>
+    <string>ALERTS_FOLDER/jobalert.py</string>
+  </array>
+
+  <!--
+    PATH lists the folders where the script finds the tools it uses (like
+    osascript, which talks to Reminders). These are the standard macOS
+    system folders.
+  -->
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key><string>/usr/bin:/bin:/usr/sbin:/sbin</string>
+  </dict>
+
+  <!--
+    When to run, using a 24 hour clock in your Mac's time zone.
+    These 4 example times are 8:05, 12:05, 16:05 (4:05 PM) and 20:05 (8:05 PM).
+    Change the numbers, delete a line to run less often, or copy a line to add a time.
+    If the Mac is asleep at a run time, macOS runs it once when the Mac
+    wakes up.
+  -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>8</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Hour</key><integer>16</integer><key>Minute</key><integer>5</integer></dict>
+    <dict><key>Hour</key><integer>20</integer><key>Minute</key><integer>5</integer></dict>
+  </array>
+
+  <!--
+    Where messages from each scheduled run are saved: the logs folder inside
+    your alerts folder. Open these files if something goes wrong.
+    The logs folder must already exist.
+  -->
+  <key>StandardOutPath</key><string>ALERTS_FOLDER/logs/launchd.out.log</string>
+  <key>StandardErrorPath</key><string>ALERTS_FOLDER/logs/launchd.err.log</string>
+
+</dict>
+</plist>

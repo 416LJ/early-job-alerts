@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Where everything lives</title>
+  <desc id="d">Your project folder, the one with this guide, holds the template folder, the images folder and README.md. Programs that run by themselves, like the timer, cannot read Desktop, Documents or Downloads, so you copy the template files into your alerts folder. You choose its name, and it must not be in Desktop, Documents, Downloads or iCloud Drive. Your alerts folder holds jobalert.py, preferences.json and companies.txt, copied from the template folder (you edit the last two), and digest.md, jobs.csv, state/seen.json, state/companies.json and the logs folder, which the script makes. Other places: the schedule file at ~/Library/LaunchAgents/your-schedule-name.plist (LaunchAgents is the standard place on every Mac), and your optional job applications spreadsheet, which stays wherever you keep it.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="640" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">Where everything lives</text>
+
+  <!-- Left: project folder -->
+  <rect x="30" y="80" width="300" height="360" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <path d="M50 98 h22 l6 6 h26 v22 h-54 z" fill="#F59E0B"/>
+  <text x="116" y="116" font-size="17" font-weight="700" fill="#78350F">Your project folder</text>
+  <text x="116" y="138" font-size="14" fill="#334155">(the one with this guide)</text>
+  <rect x="50" y="160" width="260" height="50" rx="10" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="68" y="191" font-size="16" font-weight="700" fill="#0F172A">template <tspan font-size="14" font-weight="400" fill="#475569">(files to copy)</tspan></text>
+  <rect x="50" y="222" width="260" height="50" rx="10" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="68" y="253" font-size="16" font-weight="700" fill="#0F172A">images <tspan font-size="14" font-weight="400" fill="#475569">(pictures)</tspan></text>
+  <rect x="50" y="284" width="260" height="50" rx="10" fill="#FFFFFF" stroke="#D97706"/>
+  <text x="68" y="315" font-size="16" font-weight="700" fill="#0F172A">README.md <tspan font-size="14" font-weight="400" fill="#475569">(this guide)</tspan></text>
+  <text x="50" y="364" font-size="14" fill="#334155">Why copy? The timer cannot</text>
+  <text x="50" y="384" font-size="14" fill="#334155">read your Desktop,</text>
+  <text x="50" y="404" font-size="14" fill="#334155">Documents or Downloads, so the</text>
+  <text x="50" y="424" font-size="14" fill="#334155">script must live somewhere else.</text>
+
+  <line x1="312" y1="185" x2="396" y2="185" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="355" y="175" text-anchor="middle" font-size="14" fill="#475569">copy</text>
+
+  <!-- Right: your alerts folder -->
+  <rect x="400" y="80" width="570" height="360" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="420" y="112" font-size="17" font-weight="700" fill="#1E3A8A">Your alerts folder</text>
+  <text x="420" y="134" font-size="14" fill="#334155">(any name you choose, not in Desktop, Documents,</text>
+  <text x="420" y="154" font-size="14" fill="#334155">Downloads or iCloud Drive)</text>
+
+  <text x="420" y="184" font-size="14" font-weight="700" fill="#1D4ED8">Copied from template (you edit the last two)</text>
+  <text x="420" y="210" font-size="15" font-weight="700" fill="#0F172A">jobalert.py</text>
+  <text x="620" y="210" font-size="15" fill="#1E293B">The script (no need to edit)</text>
+  <text x="420" y="234" font-size="15" font-weight="700" fill="#0F172A">preferences.json</text>
+  <text x="620" y="234" font-size="15" fill="#1E293B">Your settings and watch_companies</text>
+  <text x="420" y="258" font-size="15" font-weight="700" fill="#0F172A">companies.txt</text>
+  <text x="620" y="258" font-size="15" fill="#1E293B">More companies, one per line</text>
+
+  <line x1="415" y1="274" x2="955" y2="274" stroke="#93C5FD" stroke-width="1.5"/>
+  <text x="420" y="298" font-size="14" font-weight="700" fill="#1D4ED8">The script makes these</text>
+  <text x="420" y="324" font-size="15" font-weight="700" fill="#0F172A">digest.md</text>
+  <text x="620" y="324" font-size="15" fill="#1E293B">Matches, newest sweep first</text>
+  <text x="420" y="348" font-size="15" font-weight="700" fill="#0F172A">jobs.csv</text>
+  <text x="620" y="348" font-size="15" fill="#1E293B">Every match ever found</text>
+  <text x="420" y="372" font-size="15" font-weight="700" fill="#0F172A">state/seen.json</text>
+  <text x="620" y="372" font-size="15" fill="#1E293B">Jobs already checked</text>
+  <text x="420" y="396" font-size="15" font-weight="700" fill="#0F172A">state/companies.json</text>
+  <text x="620" y="396" font-size="15" fill="#1E293B">Careers pages found for each company</text>
+  <text x="420" y="420" font-size="15" font-weight="700" fill="#0F172A">logs/</text>
+  <text x="620" y="420" font-size="15" fill="#1E293B">What happened on each run</text>
+
+  <!-- Bottom: other places -->
+  <rect x="30" y="465" width="940" height="150" rx="14" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <text x="50" y="497" font-size="17" font-weight="700" fill="#0F172A">Other places</text>
+  <text x="50" y="529" font-size="15" font-weight="700" fill="#0F172A">~/Library/LaunchAgents/your-schedule-name.plist</text>
+  <text x="520" y="529" font-size="15" fill="#1E293B">The schedule (the timer that runs the script)</text>
+  <text x="520" y="551" font-size="14" fill="#475569">LaunchAgents is the standard place on every Mac</text>
+  <text x="50" y="587" font-size="15" font-weight="700" fill="#0F172A">Your job applications spreadsheet <tspan font-weight="400" fill="#475569">(optional)</tspan></text>
+  <text x="520" y="587" font-size="15" fill="#1E293B">Stays wherever you keep it</text>
+</svg>

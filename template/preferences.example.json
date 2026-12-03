@@ -1,0 +1,128 @@
+{
+  "_about": "EXAMPLE settings for the job alert script. Copy this file into your alerts folder (the folder where you put jobalert.py) and name the copy preferences.json. Then change the example values to fit your own search. Every value here is only an example. Names that start with _ (like _about) are notes for you. The script skips them. The next sweep uses any change you save.",
+  "seniority": {
+    "_about": "Filters jobs by level. exclude_title_regex: a job is dropped if its title has one of these words (example list). Remove a word if you want to see those jobs. Internships are NOT dropped in this example. If you do not want them, add |intern|internship|co-?op|student just before the last ) sign. max_required_years: a job is dropped if it asks for more years of experience than this.",
+    "exclude_title_regex": "\\b(senior|sr\\.?|staff|principal|lead|leader|manager|director|head|vp|vice president|chief|iii|iv)\\b",
+    "max_required_years": 3
+  },
+  "_role_title_regex_note": "role_title_regex: a job title must have at least one of these words to be kept. The | sign means 'or'. These words are only examples. Put in words for the work you want, for example designer or technician. Remove words you do not want.",
+  "role_title_regex": "\\b(nurse|nursing|analyst|coordinator|assistant)\\b",
+  "locations": {
+    "_about": "The places you want jobs in. Canadian places go in the canada list. US places go in the usa list. Each place has a match list: words to look for in a job's location, in lower case. A job is kept only if its location has one of them. Winnipeg and Denver are only examples. You can delete the whole canada or usa list if you only want one country.",
+    "canada": [
+      {
+        "_about": "Example place: Winnipeg, Manitoba.",
+        "match": [
+          "winnipeg",
+          "steinbach"
+        ]
+      }
+    ],
+    "usa": [
+      {
+        "_about": "Example place: Denver, Colorado.",
+        "match": [
+          "denver",
+          "aurora, co",
+          "lakewood, co",
+          "boulder"
+        ]
+      }
+    ]
+  },
+  "_skills_note": "skills_for_fit_score: your skills, in lower case (these are examples). Each job gets a fit score: how many of these words appear in it. The best matches are shown first. Replace the examples with your own skills.",
+  "skills_for_fit_score": [
+    "excel",
+    "scheduling",
+    "customer service",
+    "patient care"
+  ],
+  "OFF_tn_screening": {
+    "_about": "OPTIONAL EXAMPLE for advanced users. It is OFF. To turn it on, rename OFF_tn_screening to tn_screening (the script needs that exact name). It is a work visa check for US jobs only. It reads the full job description. Change the patterns to fit your own visa. exclude_regex: the job is dropped. caution_regex: the job is kept, with a note to check the visa wording. green_regex: the job is kept and tagged as visa-friendly, unless the words just before the match say no or not (so \"no visa sponsorship is available\" does not count). To turn off part of it, empty a list with [] instead of deleting it. This is not legal advice.",
+    "exclude_regex": [
+      "u\\.?s\\.? citizen(s|ship)?\\s+((is|are)\\s+)?(required|only)",
+      "must be (a )?(united states|u\\.?s\\.?) citizen",
+      "(only|exclusively) (u\\.?s\\.?|united states) citizens",
+      "citizenship (is )?required",
+      "green card holders? only",
+      "(u\\.?s\\.? )?permanent residents? only",
+      "(now|currently) (and|or) in the future without (any )?(visa|sponsorship|employment[- ]based)",
+      "without (any )?(visa|employment[- ]based) status",
+      "\\b(usc|us citizens?) (and|or|&|/) ?(gc|green card)",
+      "\\bgc (or|/) ?usc\\b"
+    ],
+    "caution_regex": [
+      "(not|unable to|will not|won't|cannot|do not|does not) (provide |offer )?(visa )?sponsor",
+      "without (the need for )?(current or future )?(visa )?sponsorship",
+      "no (visa )?sponsorship",
+      "authori[sz]ed to work in the (u\\.?s\\.?|united states)( without)?",
+      "h-?1b"
+    ],
+    "green_regex": [
+      "visa sponsorship (is )?(available|provided|offered)",
+      "(we|will) sponsor",
+      "immigration support",
+      "relocation (assistance|package|support|bonus)"
+    ],
+    "risky_title_regex": "\\b(developer|programmer|coder|web|front[- ]?end|ui)\\b",
+    "_title_note": "risky_title_regex adds a note to a US job. It does not drop the job. The note shows when the title has one of these words and does not say Engineer. Some work visas only cover certain job titles. Delete this line if you do not want the note."
+  },
+  "OFF_restricted_work": {
+    "_about": "OPTIONAL EXAMPLE for advanced users. It is OFF. To turn it on, rename OFF_restricted_work to restricted_work. Use it if you cannot take US jobs that need a government security clearance. It also catches jobs under US export laws (ITAR or EAR). It checks US jobs only. exclude_regex: the job is dropped if its title, company or description matches. caution_regex: the job is kept, with a note to look closer.",
+    "exclude_regex": [
+      "department of defen[cs]e",
+      "\\bdod\\b",
+      "\\bdo[dw]\\s?(8570|8140)\\b",
+      "\\bdcsa\\b",
+      "\\bdefense contractor\\b",
+      "\\bts/sci\\b",
+      "\\btop secret\\b",
+      "\\bsci (eligib|access)",
+      "\\bpolygraph\\b",
+      "\\bclearable\\b",
+      "(u\\.?s\\.?|us|federal|government|dod)[- ](security )?clearance",
+      "\\b(security|secret|government) clearance",
+      "public trust (clearance|position|background)",
+      "active (secret |security )?clearance",
+      "\\bitar\\b",
+      "international traffic in arms",
+      "22 cfr 12\\d",
+      "\\bear\\b(?!ly|n|th|s\\b)",
+      "export administration regulations",
+      "15 cfr 7[3-7]\\d",
+      "export[- ]control(led)?",
+      "deemed export",
+      "u\\.?s\\.? persons?\\b",
+      "export (license|licence|regulations|compliance) (required|restrictions)"
+    ],
+    "caution_regex": [
+      "\\bcui\\b",
+      "controlled unclassified",
+      "\\bcmmc\\b",
+      "\\bnist (sp )?800-171\\b",
+      "defen[cs]e",
+      "aerospace",
+      "\\bnato\\b"
+    ]
+  },
+  "notify": {
+    "_about": "How you hear about new jobs. macos_notification: true shows a pop-up on this Mac. false turns it off. reminders_list: the name of the Apple Reminders list for alerts (example name). Pick any name. The script makes the list in iCloud if it is not there yet. Reminders syncs through iCloud, so alerts also reach your iPhone. Use \"\" to turn phone alerts off. alert_top_n: how many top jobs each reminder lists.",
+    "macos_notification": true,
+    "alert_top_n": 5,
+    "reminders_list": "Job Alerts"
+  },
+  "_posted_since_note": "OPTIONAL. Only jobs posted on or after this date (YYYY-MM-DD), for example \"2026-12-01\". Jobs with no posting date are then skipped. Leave as \"\" to allow any date.",
+  "posted_since": "",
+  "applied_tracker": {
+    "_about": "OPTIONAL. Point this at your own job applications spreadsheet (.xlsx). The path and the sheet (tab) name here are examples. Jobs already in it are skipped (matched by job link, or by company and role). New roles at companies you applied to get a note. One row must hold the column names, and one of them must be exactly Company. Role, Job Posting URL, Application Date and Status are used if you have them, spelled exactly like that. Close the file in Excel before a sweep. Leave path as \"\" to turn this off.",
+    "path": "",
+    "sheet": "Applications"
+  },
+  "_watch_companies_note": "Companies to watch, by name. The script finds each one's careers page (Greenhouse, Ashby or Lever) by itself. You can also list names in companies.txt, one per line.",
+  "watch_companies": [
+    "Example Company One",
+    "Example Company Two"
+  ],
+  "_watch_tracker_companies_note": "true = also watch every company in your applications tracker (see applied_tracker). Needs a tracker path.",
+  "watch_tracker_companies": false
+}

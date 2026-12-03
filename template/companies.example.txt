@@ -1,0 +1,4 @@
+# One company name per line. Lines starting with # are ignored.
+# Copy this file into your alerts folder as companies.txt and add your own.
+Example Company One
+Example Company Two

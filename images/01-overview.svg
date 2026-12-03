@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="480" viewBox="0 0 1000 480" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">How the early job alert works</title>
+  <desc id="d">The Mac's built-in timer, launchd, starts the script at set times. Your company list comes from watch_companies in preferences.json, from companies.txt and, if you want, from your job applications spreadsheet (.xlsx). The script finds each company's careers page on Greenhouse, Ashby or Lever and checks it for free. Your filters remove jobs that do not fit. A reminder in your alerts list, an iCloud list in Reminders, pops up on your iPhone with the top new matches. Every match is also saved in your alerts folder on your Mac, in digest.md and jobs.csv. Cost: $0.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1000" height="480" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="42" text-anchor="middle" font-size="24" font-weight="700" fill="#0F172A">How the early job alert works</text>
+
+  <!-- Timer -->
+  <rect x="280" y="66" width="700" height="50" rx="10" fill="#F8FAFC" stroke="#94A3B8"/>
+  <text x="630" y="97" text-anchor="middle" font-size="16" fill="#1E293B"><tspan font-weight="700">launchd</tspan>, the Mac's built-in timer, starts the script at set times</text>
+  <line x1="380" y1="116" x2="380" y2="166" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Company list -->
+  <rect x="20" y="130" width="240" height="250" rx="14" fill="#EFF6FF" stroke="#2563EB" stroke-width="2"/>
+  <text x="140" y="160" text-anchor="middle" font-size="17" font-weight="700" fill="#1E3A8A">Your company list</text>
+  <rect x="34" y="176" width="212" height="58" rx="10" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="140" y="200" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">watch_companies</text>
+  <text x="140" y="222" text-anchor="middle" font-size="14" fill="#334155">in preferences.json</text>
+  <rect x="34" y="242" width="212" height="58" rx="10" fill="#FFFFFF" stroke="#2563EB"/>
+  <text x="140" y="266" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">companies.txt</text>
+  <text x="140" y="288" text-anchor="middle" font-size="14" fill="#334155">one name per line</text>
+  <rect x="34" y="308" width="212" height="58" rx="10" fill="#FFFFFF" stroke="#2563EB" stroke-dasharray="6 4"/>
+  <text x="140" y="332" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Job applications</text>
+  <text x="140" y="354" text-anchor="middle" font-size="14" fill="#334155">spreadsheet, optional</text>
+
+  <line x1="262" y1="255" x2="286" y2="255" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Script -->
+  <rect x="290" y="170" width="180" height="170" rx="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="380" y="204" text-anchor="middle" font-size="17" font-weight="700" fill="#14532D">jobalert.py</text>
+  <text x="380" y="234" text-anchor="middle" font-size="15" fill="#1E293B">Finds each</text>
+  <text x="380" y="256" text-anchor="middle" font-size="15" fill="#1E293B">careers page</text>
+  <text x="380" y="278" text-anchor="middle" font-size="15" fill="#1E293B">and checks it.</text>
+  <text x="380" y="310" text-anchor="middle" font-size="15" font-weight="700" fill="#14532D">Free</text>
+  <text x="380" y="364" text-anchor="middle" font-size="14" fill="#334155">Greenhouse, Ashby, Lever</text>
+
+  <!-- Filters -->
+  <rect x="505" y="200" width="150" height="110" rx="14" fill="#FEF3C7" stroke="#D97706" stroke-width="2"/>
+  <text x="580" y="235" text-anchor="middle" font-size="17" font-weight="700" fill="#78350F">Your filters</text>
+  <text x="580" y="263" text-anchor="middle" font-size="15" fill="#1E293B">Role, level,</text>
+  <text x="580" y="285" text-anchor="middle" font-size="15" fill="#1E293B">place, years</text>
+
+  <!-- Reminders -->
+  <rect x="685" y="200" width="150" height="110" rx="14" fill="#DCFCE7" stroke="#16A34A" stroke-width="2"/>
+  <text x="760" y="235" text-anchor="middle" font-size="17" font-weight="700" fill="#14532D">Reminders</text>
+  <text x="760" y="263" text-anchor="middle" font-size="15" fill="#1E293B">iCloud list:</text>
+  <text x="760" y="285" text-anchor="middle" font-size="15" fill="#1E293B">your alerts list</text>
+
+  <!-- iPhone -->
+  <rect x="865" y="200" width="115" height="110" rx="14" fill="#F1F5F9" stroke="#475569" stroke-width="2"/>
+  <text x="922" y="235" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">Your iPhone</text>
+  <text x="922" y="263" text-anchor="middle" font-size="15" fill="#1E293B">Top new</text>
+  <text x="922" y="285" text-anchor="middle" font-size="15" fill="#1E293B">matches</text>
+
+  <line x1="472" y1="255" x2="501" y2="255" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="657" y1="255" x2="681" y2="255" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="837" y1="255" x2="861" y2="255" stroke="#475569" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <text x="500" y="420" text-anchor="middle" font-size="15" fill="#334155">Every match is also saved in your alerts folder (any name you choose): digest.md (newest first) and jobs.csv.</text>
+  <text x="500" y="450" text-anchor="middle" font-size="15" font-weight="700" fill="#14532D">Cost: $0. You need a Mac, Python 3 and, for phone alerts, an iPhone.</text>
+</svg>
