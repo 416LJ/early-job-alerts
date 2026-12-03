@@ -183,7 +183,7 @@ After your first sweep, your alerts folder will hold these files:
 | `jobalert.py` | You copy it | The script that does each sweep |
 | `preferences.json` | You copy and edit it | Your settings |
 | `companies.txt` | You copy and edit it | Optional. Companies to watch, one per line |
-| `digest.md` | The script | A section for every sweep, newest at the top, with links to the matches. Sweeps with 0 matches get a section too. Inside each section, the best fit comes first. |
+| `digest.md` | The script | A section for every sweep that finds matches, newest at the top, with links to the matches. Sweeps with 0 matches are only written in the log. Inside each section, the best fit comes first. |
 | `jobs.csv` | The script | Every match ever found. Opens in Numbers or Excel. |
 | `state/companies.json` | The script | The watchlist: each company and its careers page |
 | `state/seen.json` | The script | Jobs already checked, so you never get the same job twice |

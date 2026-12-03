@@ -487,6 +487,9 @@ def applied_check(j, applied):
 # ---------------- Results ----------------
 
 def write_outputs(matches, stamp, summary):
+    # Sweeps with no matches are only recorded in the log, so the digest stays short.
+    if not matches:
+        return
     # digest.md: newest sweep first
     rows = sorted(matches, key=lambda j: (-j["fit"], j["country"], j["title"]))
     lines = [f"## {stamp:%Y-%m-%d %H:%M}: {len(rows)} new match(es)", "", summary, ""]
