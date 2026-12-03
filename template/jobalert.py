@@ -167,8 +167,7 @@ def reminder(list_name, title, body, delay_seconds=60):
   set listName to item 3 of argv
   set delaySecs to (item 4 of argv) as integer
   tell application "Reminders"
-    launch
-    if not (exists list listName) then
+    if (name of every list) does not contain listName then
       set acct to first account
       repeat with a in every account
         if name of a is "iCloud" then set acct to a
@@ -180,6 +179,7 @@ def reminder(list_name, title, body, delay_seconds=60):
   end tell
 end run'''
     err = ""
+    start_reminders()
     for attempt in range(3):
         try:
             p = subprocess.run(["osascript", "-e", script, title, body, list_name, str(delay_seconds)],
@@ -189,10 +189,22 @@ end run'''
         if p.returncode == 0:
             return True, ""
         err = p.stderr.strip()
-        # -609 "Connection is invalid" / -600 "not running": reopen Reminders and retry
-        subprocess.run(["open", "-g", "-a", "Reminders"], capture_output=True)
-        time.sleep(5)
+        # -609 "Connection is invalid" / -600 "not running": start Reminders again and retry
+        start_reminders()
     return False, err
+
+
+def start_reminders(wait_seconds=8):
+    """Start Reminders in the background and let it finish loading before it is asked anything.
+
+    On recent macOS, asking a Reminders app that is still starting up for a list by name
+    makes it crash, so it is opened the normal way first and given a few seconds.
+    """
+    running = subprocess.run(["pgrep", "-x", "Reminders"], capture_output=True).returncode == 0
+    if running:
+        return
+    subprocess.run(["open", "-g", "-a", "Reminders"], capture_output=True)
+    time.sleep(wait_seconds)
 
 
 def alert_text(matches, top_n):
